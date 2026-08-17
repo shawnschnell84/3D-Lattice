@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center 66dp Safe Area Tactical 3D Mesh / LiDAR Lattice Node Icon -->
+    <!-- Scanning Cones / Laser Rays -->
+    <path
+        android:fillColor="#1500E5FF"
+        android:pathData="M54,26 L30,76 L78,76 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E5FF" />
+    <!-- 3D Lattice Wireframe Tetrahedral Mesh -->
+    <path
+        android:fillColor="#2500E5FF"
+        android:pathData="M54,34 L36,68 L54,82 L72,68 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#00E5FF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,34 L54,82 M36,68 L72,68 M54,54 L54,34"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFB300" />
+    <!-- LiDAR Sensor Emitter Lens at Apex -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,26 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <!-- Tactical Target Reticles / Scanner Node Vertices -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M36,68 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M72,68 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,82 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Tactical Corner Brackets (Anduril Lattice HUD style) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,32 L24,24 L32,24 M76,24 L84,24 L84,32 M24,76 L24,84 L32,84 M76,84 L84,84 L84,76"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Lattice 3D",
+  "description": "Tactical 3D LiDAR scanning, real-time mesh processing, and cloud telemetry integration styled with Anduril Lattice military aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
